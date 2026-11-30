@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Device Image Map</title>
+
+    <style>
+        section{
+            height:100px;
+            width: 200px;
+            padding:20px;
+            border:2px solid black;
+            margin:20px;
+        }
+
+        #laptop{background:lightblue;}
+        #mobile{background:lightgreen;}
+        #HeadPhone{background:lightpink;}
+        #tree{background:rgb(9, 240, 78);}
+        #tea{background-color: darkgoldenrod;}
+        #camera{background-color: rgb(154, 60, 216);}
+        #mouse{background-color: rgb(82, 218, 172);}
+
+
+    </style>
+</head>
+
+
+<body>
+
+<h1>Click Device from Image Map</h1>
+
+<!-- IMAGE MAP -->
+<img src="image.png" usemap="#imagemap" >
+
+<map name="imagemap">
+
+    <!-- Laptop -->
+    <area href="#laptop"
+          shape="poly"
+          coords="72,69,73,109,157,111,157,53,158,38,69,36"
+          
+          alt="Laptop"
+          title="Laptop">
+
+    <!-- Mobile -->
+    <area shape="poly"
+          coords="54,95,64,95,53,121,66,121"
+          href="#mobile"
+          alt="Mobile"
+          title="Mobile">
+
+    <!-- HeadPhone -->
+    <area href="#HeadPhone"
+    shape="poly"
+          coords="29,106,38,106,37,98,25,96,20,101,11,96,7,88,10,76,15,73,20,69,26,69,35,67,40,71,40,77,45,81,47,88,40,88,33,77,25,76,17,78,15,86"
+          
+          alt="HeadPhone"
+          title="HeadPhone">
+
+    <!-- Tree -->
+    <area  href="#tree"
+     shape="poly"
+          coords="185,60,189,63,202,67,220,64,226,53,226,40,217,32,204,28,193,28,189,35,181,40,177,47"
+         
+          alt="Tree"
+          title="Tree">
+
+          <br>
+
+
+          <area href="#tea"
+          shape="poly"
+          coords="46,67,51,60,54,50,45,44,39,48,38,56,41,61"
+          alt="Tea"
+          title="Tea">
+          <br>
+           <!--Camera-->
+           <area shape="poly"
+            coords="170,114,182,114,189,100,181,85,168,84" 
+            href="#camera" 
+            alt="Camera"
+             title="Camera">
+             <br>
+             <!--Mouse-->
+           <area shape="poly" 
+           coords="142,135,149,135,156,130,156,123,151,116,146,121,142,125" 
+"
+            href="#mouse" 
+            alt="Mouse"
+            title="Mouse">
+           
+
+</map>
+
+<hr>
+
+<!-- SECTIONS -->
+
+<section id="laptop">
+    <h2>Laptop Section</h2>
+    <p>Laptop is a portable computer used for work, study and gaming.</p>
+</section>
+
+<section id="mobile">
+    <h2>Mobile Section</h2>
+    <p>Mobile phone is used for calling, chatting and internet browsing.</p>
+</section>
+
+<section id="HeadPhone">
+    <h2>HeadPhone Section</h2>
+    <p>This is a Listing and recording device bigger than earphone.</p>
+</section>
+
+<section id="tree">
+    <h2>Tree Section</h2>
+    <p>Tree gives the oxygen </p>
+</section>
+<section id="tea">
+    <h2>Tea Section</h2>
+    <p>Tea is for relax</p>
+</section> <br>
+
+<section id=camera>
+<h2>Camera section</h2>
+<p>Camera is used for the capture the picture</p>
+</section>
+
+
+<section id="mouse">
+    <h2> Mouse section</h2>
+    <p>Mouse is used for the input command to machine</p>
+</section>
+<br>
+
+
+
+</body>
+</html>
